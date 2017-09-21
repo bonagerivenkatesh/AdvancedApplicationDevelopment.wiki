@@ -1,6 +1,6 @@
 Team Members
-Venkatesh Bonageri
-Sai Nishanth Dilly
+Venkatesh Bonageri,
+Sai Nishanth Dilly,
 Vikas Deshpande
 
 The assignment was to create an Beacon based messaging application to unlock the sent messages based on the beacon set by the sender. We are using MYSQL as database, NodeJS and the Android application to develop the application.
