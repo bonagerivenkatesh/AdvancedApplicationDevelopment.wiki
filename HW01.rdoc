@@ -1,0 +1,15 @@
+Team Members
+Venkatesh Bonageri
+Sai Nishanth Dilly
+Vikas Deshpande
+
+The assignment was to create an Beacon based messaging application to unlock the sent messages based on the beacon set by the sender. We are using MYSQL as database, NodeJS and the Android application to develop the application.
+
+MYSQL:
+The backend (MYSQL) has been deployed in Amazon Web Services. It contains a tables users and inbox in the database HW01
+NodeJS:
+The NodejS has been deployed to an Amazon Web Services EC2.  The client calls the specific api based on the functionality selected by the user. The client will send the region details to the api based on the beacon data and the API connects to the EC2 MYSQL instance and unlocks all the messages of that region and sends these details to the client and is populated in the JSON format which is readable from the Mobile Application. If no beacons are detected then the app will not send any region details and the api will return the messages as it is.
+
+Android Mobile Application:
+The application is having SignUp, Login, Inbox, Create Message, Read Message activities.
+It will check for the nearest beacon and will send the region details based on this to the api and will receive the data in the json format. The app will parse the json and will display the list in the recycler view.  
