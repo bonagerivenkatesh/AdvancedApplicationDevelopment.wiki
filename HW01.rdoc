@@ -13,3 +13,5 @@ The NodejS has been deployed to an Amazon Web Services EC2.  The client calls th
 Android Mobile Application:
 The application is having SignUp, Login, Inbox, Create Message, Read Message activities.
 It will check for the nearest beacon and will send the region details based on this to the api and will receive the data in the json format. The app will parse the json and will display the list in the recycler view.  
+
+The demo of this app can be found in https://www.youtube.com/watch?v=63gRUzwIcIA&t=13s
